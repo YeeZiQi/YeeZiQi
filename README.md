@@ -99,17 +99,14 @@ I hope to develop deeper knowledge in these fields through academic study, pract
 🚀 Featured Projects
 💻 PC Assemble
 
-<a href="https://github.com/YeeZiQi/professional-development-portfolio/tree/main/PC_assemble">
+
+<a href="https://github.com/YeeZiQi/SECP1513-TIS-Project/tree/main">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-00C9DB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-Repository: professional-development-portfolio / PC_assemble
+Repository: SECP1513-TIS-Project
 
 An academic/personal project repository that forms part of my professional development portfolio.
-
-Explore the PC Assemble project →
-
-More project details and technologies can be added as the repository develops.
 
 🌱 More Projects Coming Soon
 
