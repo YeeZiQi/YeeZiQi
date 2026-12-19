@@ -17,7 +17,6 @@
 
 </div>
 
-</div>
 
 👋 Hello, I'm Yee Zi Qi
 🎓 Computer Science Student @ Universiti Teknologi Malaysia
