@@ -88,16 +88,24 @@ Development Environment & Platforms
 I'm particularly interested in exploring the following areas within computer science and information security.
 
 Research Area	Interest
+
 🔐 Cybersecurity	Understanding cybersecurity principles, threats, and defensive security practices.
+
 🌐 Computer Networking	Exploring network architectures, communication protocols, and infrastructure.
+
 🛡️ Network Security	Understanding network vulnerabilities and methods of protecting network systems.
+
 🔎 Penetration Testing	Learning authorized security assessment and vulnerability identification.
+
 🕵️ Digital Forensics	Exploring digital evidence identification, preservation, and investigation.
+
 
 I hope to develop deeper knowledge in these fields through academic study, practical exercises, and hands-on projects.
 
 🚀 Featured Projects
 💻 PC Assemble
+📝 Poster Summary of Webinar
+📹 AI Video on NALI 2026
 
 
 <a href="https://github.com/YeeZiQi/SECP1513-TIS-Project/tree/main">
